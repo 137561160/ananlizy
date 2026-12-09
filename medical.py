@@ -20,6 +20,47 @@ We will review your needs and explain what CHC can coordinate and what the hospi
 CHC — Making cross-border medical care simpler and safer.
 CHC is a medical coordination service, not a hospital or medical provider. Treatment decisions and final pricing are determined by the hospital’s medical team.
 ------------------------------------------------------------------------------
+Visiting China for business or travel? 🇨🇳 No need to wait—book your health check-up at any time and experience world-class VIP medical screening!
+✅ VIP Health Check-up: Approx. $720 USD (includes brain MRI, CT scans, and comprehensive blood work)
+✅ **Dual-Core Imaging & Assessment:** $990 USD (includes in-depth diagnostic imaging and a comprehensive health restoration plan)
+Your exclusive VIP experience includes:
+🗣️ Dedicated English-speaking interpreter/guide
+⏱️ English medical reports provided by early May
+🏥 VIP clinical environment; breakfast included
+👥 Book with a companion and save $50 USD!
+Perfectly tailored to fit your travel itinerary. Contact us via WhatsApp to book your appointment!
+📱 WhatsApp: +86 13121403109
+Title: VIP Health Check-ups in China | Starting from $720 USD ✈️
+-------------------------------------------------------------
+Looking for Quality Medical Care in China? 🇨🇳
+
+Yilutong Medical is here to help international patients explore healthcare options in China.
+
+We provide:
+✔ Medical Information Consultation
+✔ Hospital & Doctor Coordination
+✔ Appointment Assistance
+✔ Language & Communication Support
+✔ Medical Travel Assistance
+
+Let us help make your medical journey in China easier and more convenient.
+
+📍 Based in Chengdu, China
+
+Your Health, Our Mission.
+
+-------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
 
 
   
